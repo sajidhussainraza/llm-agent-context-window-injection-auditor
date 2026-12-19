@@ -1,0 +1,28 @@
+{
+  "tool": "llm-agent-context-window-injection-auditor",
+  "version": "1.0.0",
+  "title": "LLM Agent Context Window Injection Auditor",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "agent-context-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "agent-context-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "agent-context-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}

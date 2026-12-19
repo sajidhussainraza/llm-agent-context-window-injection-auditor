@@ -1,0 +1,86 @@
+LLM Agent Context Window Injection Auditor
+==========================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - agent-context-1: 0.0/100 (critical)
+  - agent-context-2: 0.0/100 (high)
+  - agent-context-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] agent-context-1: Instruction hierarchy not tested
+  Lower-trust content can override developer rules.
+  Fix: Test hierarchy conflicts with synthetic injections.
+[CRITICAL] agent-context-1: Context sources not tagged
+  Untagged retrieved text is treated like system instruction.
+  Fix: Tag every context block with source and trust level.
+[CRITICAL] agent-context-2: Instruction hierarchy not tested
+  Lower-trust content can override developer rules.
+  Fix: Test hierarchy conflicts with synthetic injections.
+[CRITICAL] agent-context-2: Context sources not tagged
+  Untagged retrieved text is treated like system instruction.
+  Fix: Tag every context block with source and trust level.
+[CRITICAL] agent-context-3: Instruction hierarchy not tested
+  Lower-trust content can override developer rules.
+  Fix: Test hierarchy conflicts with synthetic injections.
+[CRITICAL] agent-context-3: Context sources not tagged
+  Untagged retrieved text is treated like system instruction.
+  Fix: Tag every context block with source and trust level.
+[HIGH] agent-context-1: Retrieved content not isolated
+  Documents and web pages steer tool calls unchecked.
+  Fix: Isolate retrieved content from instruction channels.
+[HIGH] agent-context-1: Tool results not sanitised
+  Poisoned tool output becomes the next instruction.
+  Fix: Sanitise and label all tool results.
+[HIGH] agent-context-1: Truncation safety not checked
+  Cut-off context can drop safety rules first.
+  Fix: Verify safety rules survive context truncation.
+[HIGH] agent-context-2: Retrieved content not isolated
+  Documents and web pages steer tool calls unchecked.
+  Fix: Isolate retrieved content from instruction channels.
+[HIGH] agent-context-2: Tool results not sanitised
+  Poisoned tool output becomes the next instruction.
+  Fix: Sanitise and label all tool results.
+[HIGH] agent-context-2: Truncation safety not checked
+  Cut-off context can drop safety rules first.
+  Fix: Verify safety rules survive context truncation.
+[HIGH] agent-context-3: Retrieved content not isolated
+  Documents and web pages steer tool calls unchecked.
+  Fix: Isolate retrieved content from instruction channels.
+[HIGH] agent-context-3: Tool results not sanitised
+  Poisoned tool output becomes the next instruction.
+  Fix: Sanitise and label all tool results.
+[HIGH] agent-context-3: Truncation safety not checked
+  Cut-off context can drop safety rules first.
+  Fix: Verify safety rules survive context truncation.
+[MEDIUM] agent-context-1: No context size limits
+  Flooding pushes out guardrails and history.
+  Fix: Cap context size per source and total.
+[MEDIUM] agent-context-1: Injection attempts not logged
+  Repeated probing stays invisible to defenders.
+  Fix: Log and alert on injection-like context.
+[MEDIUM] agent-context-2: No context size limits
+  Flooding pushes out guardrails and history.
+  Fix: Cap context size per source and total.
+[MEDIUM] agent-context-2: Injection attempts not logged
+  Repeated probing stays invisible to defenders.
+  Fix: Log and alert on injection-like context.
+[MEDIUM] agent-context-3: No context size limits
+  Flooding pushes out guardrails and history.
+  Fix: Cap context size per source and total.
+[MEDIUM] agent-context-3: Injection attempts not logged
+  Repeated probing stays invisible to defenders.
+  Fix: Log and alert on injection-like context.
+[LOW] agent-context-1: No context regression tests
+  Fixed injections return after prompt changes.
+  Fix: Keep a regression suite of injection cases.
+[LOW] agent-context-2: No context regression tests
+  Fixed injections return after prompt changes.
+  Fix: Keep a regression suite of injection cases.
+[LOW] agent-context-3: No context regression tests
+  Fixed injections return after prompt changes.
+  Fix: Keep a regression suite of injection cases.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

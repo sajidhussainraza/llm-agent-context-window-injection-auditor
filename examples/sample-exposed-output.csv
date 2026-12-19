@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,agent-context-1,source_tagging_enforced,Context sources not tagged,Untagged retrieved text is treated like system instruction.,Tag every context block with source and trust level.,48.5,D,UNGUARDED
+critical,agent-context-2,instruction_hierarchy_tested,Instruction hierarchy not tested,Lower-trust content can override developer rules.,Test hierarchy conflicts with synthetic injections.,48.5,D,UNGUARDED
+critical,agent-context-3,source_tagging_enforced,Context sources not tagged,Untagged retrieved text is treated like system instruction.,Tag every context block with source and trust level.,48.5,D,UNGUARDED
+high,agent-context-1,retrieved_content_isolated,Retrieved content not isolated,Documents and web pages steer tool calls unchecked.,Isolate retrieved content from instruction channels.,48.5,D,UNGUARDED
+high,agent-context-1,tool_results_sanitised,Tool results not sanitised,Poisoned tool output becomes the next instruction.,Sanitise and label all tool results.,48.5,D,UNGUARDED
+high,agent-context-2,truncation_safety_checked,Truncation safety not checked,Cut-off context can drop safety rules first.,Verify safety rules survive context truncation.,48.5,D,UNGUARDED
+high,agent-context-3,retrieved_content_isolated,Retrieved content not isolated,Documents and web pages steer tool calls unchecked.,Isolate retrieved content from instruction channels.,48.5,D,UNGUARDED
+high,agent-context-3,tool_results_sanitised,Tool results not sanitised,Poisoned tool output becomes the next instruction.,Sanitise and label all tool results.,48.5,D,UNGUARDED
+medium,agent-context-1,injection_attempts_logged,Injection attempts not logged,Repeated probing stays invisible to defenders.,Log and alert on injection-like context.,48.5,D,UNGUARDED
+medium,agent-context-2,context_size_limits,No context size limits,Flooding pushes out guardrails and history.,Cap context size per source and total.,48.5,D,UNGUARDED
+medium,agent-context-3,injection_attempts_logged,Injection attempts not logged,Repeated probing stays invisible to defenders.,Log and alert on injection-like context.,48.5,D,UNGUARDED
+low,agent-context-2,context_regression_tests,No context regression tests,Fixed injections return after prompt changes.,Keep a regression suite of injection cases.,48.5,D,UNGUARDED

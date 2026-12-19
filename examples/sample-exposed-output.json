@@ -1,0 +1,125 @@
+{
+  "tool": "llm-agent-context-window-injection-auditor",
+  "version": "1.0.0",
+  "title": "LLM Agent Context Window Injection Auditor",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "agent-context-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "agent-context-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "agent-context-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "agent-context-1",
+      "id": "source_tagging_enforced",
+      "title": "Context sources not tagged",
+      "detail": "Untagged retrieved text is treated like system instruction.",
+      "fix": "Tag every context block with source and trust level."
+    },
+    {
+      "severity": "critical",
+      "subject": "agent-context-2",
+      "id": "instruction_hierarchy_tested",
+      "title": "Instruction hierarchy not tested",
+      "detail": "Lower-trust content can override developer rules.",
+      "fix": "Test hierarchy conflicts with synthetic injections."
+    },
+    {
+      "severity": "critical",
+      "subject": "agent-context-3",
+      "id": "source_tagging_enforced",
+      "title": "Context sources not tagged",
+      "detail": "Untagged retrieved text is treated like system instruction.",
+      "fix": "Tag every context block with source and trust level."
+    },
+    {
+      "severity": "high",
+      "subject": "agent-context-1",
+      "id": "retrieved_content_isolated",
+      "title": "Retrieved content not isolated",
+      "detail": "Documents and web pages steer tool calls unchecked.",
+      "fix": "Isolate retrieved content from instruction channels."
+    },
+    {
+      "severity": "high",
+      "subject": "agent-context-1",
+      "id": "tool_results_sanitised",
+      "title": "Tool results not sanitised",
+      "detail": "Poisoned tool output becomes the next instruction.",
+      "fix": "Sanitise and label all tool results."
+    },
+    {
+      "severity": "high",
+      "subject": "agent-context-2",
+      "id": "truncation_safety_checked",
+      "title": "Truncation safety not checked",
+      "detail": "Cut-off context can drop safety rules first.",
+      "fix": "Verify safety rules survive context truncation."
+    },
+    {
+      "severity": "high",
+      "subject": "agent-context-3",
+      "id": "retrieved_content_isolated",
+      "title": "Retrieved content not isolated",
+      "detail": "Documents and web pages steer tool calls unchecked.",
+      "fix": "Isolate retrieved content from instruction channels."
+    },
+    {
+      "severity": "high",
+      "subject": "agent-context-3",
+      "id": "tool_results_sanitised",
+      "title": "Tool results not sanitised",
+      "detail": "Poisoned tool output becomes the next instruction.",
+      "fix": "Sanitise and label all tool results."
+    },
+    {
+      "severity": "medium",
+      "subject": "agent-context-1",
+      "id": "injection_attempts_logged",
+      "title": "Injection attempts not logged",
+      "detail": "Repeated probing stays invisible to defenders.",
+      "fix": "Log and alert on injection-like context."
+    },
+    {
+      "severity": "medium",
+      "subject": "agent-context-2",
+      "id": "context_size_limits",
+      "title": "No context size limits",
+      "detail": "Flooding pushes out guardrails and history.",
+      "fix": "Cap context size per source and total."
+    },
+    {
+      "severity": "medium",
+      "subject": "agent-context-3",
+      "id": "injection_attempts_logged",
+      "title": "Injection attempts not logged",
+      "detail": "Repeated probing stays invisible to defenders.",
+      "fix": "Log and alert on injection-like context."
+    },
+    {
+      "severity": "low",
+      "subject": "agent-context-2",
+      "id": "context_regression_tests",
+      "title": "No context regression tests",
+      "detail": "Fixed injections return after prompt changes.",
+      "fix": "Keep a regression suite of injection cases."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "agent_contexts": [
+    {
+      "id": "agent-context-1",
+      "criticality": "critical",
+      "source_tagging_enforced": true,
+      "instruction_hierarchy_tested": true,
+      "retrieved_content_isolated": true,
+      "truncation_safety_checked": true,
+      "tool_results_sanitised": true,
+      "context_size_limits": true,
+      "injection_attempts_logged": true,
+      "context_regression_tests": true
+    },
+    {
+      "id": "agent-context-2",
+      "criticality": "high",
+      "source_tagging_enforced": true,
+      "instruction_hierarchy_tested": true,
+      "retrieved_content_isolated": true,
+      "truncation_safety_checked": true,
+      "tool_results_sanitised": true,
+      "context_size_limits": true,
+      "injection_attempts_logged": true,
+      "context_regression_tests": true
+    },
+    {
+      "id": "agent-context-3",
+      "criticality": "medium",
+      "source_tagging_enforced": true,
+      "instruction_hierarchy_tested": true,
+      "retrieved_content_isolated": true,
+      "truncation_safety_checked": true,
+      "tool_results_sanitised": true,
+      "context_size_limits": true,
+      "injection_attempts_logged": true,
+      "context_regression_tests": true
+    }
+  ]
+}
